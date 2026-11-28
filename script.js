@@ -129,7 +129,7 @@ const CONFIG =
   ],
 
   dxpekids: [
-    { name:'miyamura', music:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.gif', background:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.mp4', discordId:'743733176467324950' },
+    { name:'miyamura', music:'https://file.garden/awVxG5QkvdQT3UfA/miyamura.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.gif', discordId:'743733176467324950' },
     { name:'vera', music:'https://file.garden/awVxG5QkvdQT3UfA/Forgot%20about%20Dre.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/c73f03e4943f76faae68aec2edfc2697.gif', discordId:'976255572519321620' },
     { name:'viz', music:'https://file.garden/awVxG5QkvdQT3UfA/Incredible%20Sauce.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/iv13.gif', discordId:'876139616309215252' },
     { name:'kim', music:'https://file.garden/awVxG5QkvdQT3UfA/Agora%20Hills.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/c05c6ff5147e3684ffd5c4f0a51614cc.gif', discordId:'1358465168144732261' },
