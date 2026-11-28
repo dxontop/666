@@ -129,9 +129,8 @@ const CONFIG =
   ],
 
   dxpekids: [
-    { name:'omsimnida', discordId:'' },
-    { name:'jano', discordId:'' },
-    { name:'lian', music:'', background:'', discordId:'' },
+    { name:'miyamura', music:'https://file.garden/awVxG5QkvdQT3UfA/miyamura.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.mp4', discordId:'743733176467324950' },
+    { name:'', music:'', background:'', discordId:'' },
   ],
 
   members: [
