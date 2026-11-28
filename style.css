@@ -158,3 +158,279 @@ body.in #shell{opacity:1;visibility:visible;transform:none;transition:opacity 1.
   .tagline{animation:none;color:#f4f4f4}
   .reveal,.reveal .row > *{opacity:1 !important;transform:none !important}
 }
+
+
+/* ========================================
+   666 GANGS DESIGN
+   ======================================== */
+
+#gangs {
+  margin-bottom: 30px;
+}
+
+
+/* Scrolling viewport */
+
+.gangs-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 5px 0 12px;
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+}
+
+
+/* Moving track */
+
+.gangs-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: gangs-scroll 36s linear infinite;
+}
+
+
+/* Pause on hover */
+
+.gangs-viewport:hover .gangs-track {
+  animation-play-state: paused;
+}
+
+
+/* Groups */
+
+.gangs-group {
+  display: flex;
+  flex: none;
+  gap: 14px;
+  padding-right: 14px;
+}
+
+
+/* Server cards */
+
+.gangs-card {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 12px;
+
+  width: clamp(220px, 26vw, 285px);
+  min-height: 78px;
+  padding: 13px;
+
+  color: #ff6b78;
+  text-decoration: none;
+
+  border: 1px solid rgba(255,36,56,.28);
+  border-radius: 9px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(35,5,10,.94),
+    rgba(8,1,3,.96)
+  );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255,80,95,.05),
+    0 8px 24px rgba(0,0,0,.25);
+
+  transition:
+    border-color .25s,
+    transform .25s,
+    box-shadow .25s;
+}
+
+
+/* Hover effect */
+
+.gangs-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(255,36,56,.7);
+
+  box-shadow:
+    0 0 22px rgba(255,36,56,.13),
+    inset 0 1px 0 rgba(255,80,95,.08);
+}
+
+
+/* Server icon */
+
+.gangs-card-icon {
+  display: grid;
+  flex: none;
+
+  width: 46px;
+  height: 46px;
+
+  overflow: hidden;
+  place-items: center;
+
+  border: 1px solid rgba(255,36,56,.3);
+  border-radius: 50%;
+
+  background: #1a070a;
+}
+
+.gangs-card-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Fallback */
+
+.gangs-card-fallback {
+  color: #ff2438;
+  font-size: 15px;
+  font-weight: 700;
+
+  text-shadow: 0 0 10px rgba(255,36,56,.6);
+}
+
+
+/* Card text */
+
+.gangs-card-copy {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.gangs-card-name {
+  overflow: hidden;
+
+  color: #ff7b87;
+  font-size: 12px;
+  font-weight: 600;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* Counts */
+
+.gangs-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  color: #b33a46;
+  font-size: 9px;
+  letter-spacing: .02em;
+}
+
+.gangs-card-online {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.gangs-card-online i {
+  width: 6px;
+  height: 6px;
+  flex: none;
+
+  border-radius: 50%;
+  background: #4ade80;
+
+  box-shadow: 0 0 7px rgba(74,222,128,.65);
+}
+
+.gangs-card-online.is-error i {
+  background: #b33a46;
+  box-shadow: none;
+}
+
+.gangs-card-total {
+  color: #8b555c;
+}
+
+
+/* Arrow */
+
+.gangs-card-arrow {
+  flex: none;
+  color: #ff2438;
+  font-size: 17px;
+}
+
+
+/* Status */
+
+.gangs-status {
+  margin: 5px 0 0;
+
+  text-align: center;
+
+  color: #75434a;
+  font-size: 9px;
+  letter-spacing: .04em;
+}
+
+
+/* Scrolling animation */
+
+@keyframes gangs-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* Mobile */
+
+@media(max-width:700px) {
+
+  .gangs-card {
+    width: 230px;
+    min-height: 72px;
+    padding: 11px;
+  }
+
+  .gangs-track {
+    animation-duration: 30s;
+  }
+
+}
+
+
+/* Accessibility */
+
+@media(prefers-reduced-motion:reduce) {
+
+  .gangs-track {
+    animation: none;
+  }
+
+  .gangs-group[aria-hidden="true"] {
+    display: none;
+  }
+
+  .gangs-viewport {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+}
