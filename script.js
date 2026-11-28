@@ -128,6 +128,12 @@ const CONFIG =
     { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/brent%20faiyaz%20-%20gang%20over%20luv%20nyx2.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/nyxbanner2', discordId:'1295876694267133986' },
   ],
 
+  dxpekids: [
+    { name:'omsimnida', discordId:'736197542244778115' },
+    { name:'jano', discordId:'903443943423901726' },
+    { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
+  ],
+
   members: [
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
@@ -308,7 +314,7 @@ function profileBanner(member){
 }
 
 const validOnly = arr => (arr || []).filter(m => m && m.name && m.name.trim());
-const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.members];
+const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids. CONFIG.members];
 const BYID = {};
 ALL_POOLS().forEach(pool => validOnly(pool).forEach(m => { if(!BYID[m.discordId]) BYID[m.discordId] = m; }));
 const ALL = Object.keys(BYID);
@@ -329,6 +335,7 @@ const GROUPS = [
   ['Void Warden', CONFIG.voidWardens, 0],
   ['Twin Devils', CONFIG.twinDevils, 2],
   ['Reapers', CONFIG.reapers, 0],
+  ['Dxpekids', CONFIG.dxpekids, 0],
   ['Members', CONFIG.members, 0],
 ];
 
