@@ -129,7 +129,7 @@ const CONFIG =
   ],
 
   dxpekids: [
-    { name:'miyamura', music:'https://file.garden/awVxG5QkvdQT3UfA/miyamura.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.mp4', discordId:'743733176467324950' },
+    { name:'miyamura', music:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.gif', background:'https://file.garden/awVxG5QkvdQT3UfA/W7tUag5WpNmpR4QX0.mp4', discordId:'743733176467324950' },
     { name:'', music:'', background:'', discordId:'' },
   ],
 
