@@ -426,30 +426,253 @@ rosterEl.innerHTML = GROUPS
   .join('');
 
 
-const gangsGrid = document.getElementById('gangsGrid');
 
-if (gangsGrid) {
-  gangsGrid.innerHTML = (CONFIG.gangs.servers || []).map(server => `
-    <a href="${esc(server.invite)}"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="group flex flex-col gap-3 rounded-lg border border-blood/25 bg-[#0a0104] p-5 text-left transition hover:border-blood/60 hover:bg-blood/[.04]">
+// ========================================
+// 666 GANGS SYSTEM
+// ========================================
 
-      <span class="text-[9px] uppercase tracking-[.22em] text-blood-dim">
-        666 NETWORK
-      </span>
+const gangsTrack = document.getElementById('gangsTrack');
+const gangsStatus = document.getElementById('gangsStatus');
 
-      <span class="text-base uppercase tracking-[.12em] text-blood-soft">
-        ${esc(server.name)}
-      </span>
+let gangsRefreshing = false;
 
-      <span class="text-[10px] uppercase tracking-[.18em] text-blood">
-        JOIN SERVER ↗
-      </span>
 
-    </a>
-  `).join('');
+// Extract Discord invite code
+function gangsInviteCode(value) {
+  const input = String(value || '').trim();
+
+  const match = input.match(
+    /(?:https?:\/\/)?(?:www\.)?(?:discord\.gg|discord(?:app)?\.com\/invite)\/([A-Za-z0-9-]+)/i
+  );
+
+  return match ? match[1] : (
+    /^[A-Za-z0-9-]+$/.test(input) ? input : ''
+  );
 }
+
+
+// Generate server card
+function gangsCardHTML(server, data, failed) {
+
+  const code = gangsInviteCode(server.invite);
+
+  const guild = data && data.guild
+    ? data.guild
+    : {};
+
+  const name = server.name || guild.name || 'Discord server';
+
+  const iconHash = typeof guild.icon === 'string'
+    ? guild.icon
+    : '';
+
+  const iconExt = iconHash.startsWith('a_')
+    ? 'gif'
+    : 'png';
+
+  const iconUrl = guild.id && iconHash
+    ? 'https://cdn.discordapp.com/icons/' +
+      encodeURIComponent(guild.id) + '/' +
+      encodeURIComponent(iconHash) + '.' +
+      iconExt + '?size=128'
+    : '';
+
+  const online = data &&
+    Number.isFinite(data.approximate_presence_count)
+    ? data.approximate_presence_count.toLocaleString()
+    : '—';
+
+  const total = data &&
+    Number.isFinite(data.approximate_member_count)
+    ? data.approximate_member_count.toLocaleString()
+    : '—';
+
+  const tag = code ? 'a' : 'div';
+
+  const linkAttrs = code
+    ? 'href="https://discord.gg/' +
+      encodeURIComponent(code) +
+      '" target="_blank" rel="noopener noreferrer"'
+    : '';
+
+  return '<' + tag + ' class="gangs-card" ' + linkAttrs +
+    ' aria-label="' + esc(name) + '">' +
+
+      '<span class="gangs-card-icon">' +
+
+        (iconUrl
+          ? '<img src="' + esc(iconUrl) + '" alt="" loading="lazy">'
+          : '<span class="gangs-card-fallback">666</span>') +
+
+      '</span>' +
+
+      '<span class="gangs-card-copy">' +
+
+        '<strong class="gangs-card-name">' +
+          esc(name) +
+        '</strong>' +
+
+        '<span class="gangs-card-meta">' +
+
+          '<span class="gangs-card-online' +
+            (failed ? ' is-error' : '') +
+            '"><i></i>' +
+            (failed ? 'invite unavailable' : online + ' online') +
+          '</span>' +
+
+          '<span class="gangs-card-total">' +
+            total + ' members' +
+          '</span>' +
+
+        '</span>' +
+
+      '</span>' +
+
+      '<span class="gangs-card-arrow">↗</span>' +
+
+    '</' + tag + '>';
+}
+
+
+// Refresh server information
+async function refreshGangs() {
+
+  if (!gangsTrack || gangsRefreshing) return;
+
+  const settings = CONFIG.gangs || {};
+
+  const servers = Array.isArray(settings.servers)
+    ? settings.servers.filter(server => server && server.invite)
+    : [];
+
+  if (!servers.length) {
+    gangsTrack.replaceChildren();
+    if (gangsStatus) {
+      gangsStatus.textContent = 'No gangs configured.';
+    }
+    return;
+  }
+
+  gangsRefreshing = true;
+
+  if (gangsStatus) {
+    gangsStatus.textContent = 'SYNCING DISCORD SERVERS...';
+  }
+
+  try {
+
+    const results = await Promise.all(
+
+      servers.map(async server => {
+
+        const code = gangsInviteCode(server.invite);
+
+        if (!code) {
+          return { server, data: null, failed: true };
+        }
+
+        try {
+
+          const response = await fetch(
+            'https://discord.com/api/v10/invites/' +
+            encodeURIComponent(code) +
+            '?with_counts=true'
+          );
+
+          if (!response.ok) {
+            throw new Error('Invite request failed');
+          }
+
+          const data = await response.json();
+
+          return {
+            server,
+            data,
+            failed: false
+          };
+
+        } catch (error) {
+
+          console.warn(
+            '666 GANGS: Could not load ' + server.name,
+            error
+          );
+
+          return {
+            server,
+            data: null,
+            failed: true
+          };
+
+        }
+
+      })
+
+    );
+
+
+    // Generate first group
+    const cards = results
+      .map(item =>
+        gangsCardHTML(item.server, item.data, item.failed)
+      )
+      .join('');
+
+    const firstGroup = document.createElement('div');
+
+    firstGroup.className = 'gangs-group';
+    firstGroup.innerHTML = cards;
+
+
+    // Duplicate for continuous scrolling
+    const secondGroup = firstGroup.cloneNode(true);
+
+    secondGroup.setAttribute('aria-hidden', 'true');
+
+    secondGroup.querySelectorAll('a').forEach(link => {
+      link.tabIndex = -1;
+    });
+
+
+    // Insert cards
+    gangsTrack.replaceChildren(firstGroup, secondGroup);
+
+
+    // Update status
+    const failedCount = results.filter(
+      item => item.failed
+    ).length;
+
+    if (gangsStatus) {
+      gangsStatus.textContent = failedCount
+        ? failedCount + ' invite(s) could not be loaded.'
+        : 'APPROXIMATE SERVER COUNTS · AUTO REFRESH ENABLED';
+    }
+
+  } finally {
+
+    gangsRefreshing = false;
+
+  }
+
+}
+
+
+// Initial loading
+refreshGangs();
+
+
+// Automatic refresh
+const requestedGangsRefresh = Number(
+  CONFIG.gangs && CONFIG.gangs.refreshMs
+);
+
+const gangsRefreshMs = Number.isFinite(requestedGangsRefresh)
+  ? Math.max(15000, requestedGangsRefresh)
+  : 60000;
+
+setInterval(refreshGangs, gangsRefreshMs);
+
   
 
 const revealRoot = document.getElementById('shell');
