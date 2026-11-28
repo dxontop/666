@@ -504,3 +504,187 @@ body.in #shell{opacity:1;visibility:visible;transform:none;transition:opacity 1.
 
 }
 
+
+/* ==========================================
+   666 — MOBILE POLISH
+   Existing website only. Desktop unaffected.
+   ========================================== */
+
+@media (max-width: 700px) {
+
+  /* Mobile viewport and safe areas */
+  #root {
+    height: 100dvh;
+  }
+
+  #shell {
+    padding-left: max(14px, env(safe-area-inset-left));
+    padding-right: max(14px, env(safe-area-inset-right));
+    padding-top: max(18px, env(safe-area-inset-top));
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+
+  /* HERO */
+  #hero {
+    min-height: calc(
+      100svh
+      - max(18px, env(safe-area-inset-top))
+      - max(24px, env(safe-area-inset-bottom))
+    );
+  }
+
+  .banner-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  #banner {
+    max-width: 100%;
+  }
+
+  #hero > p {
+    margin-top: clamp(20px, 5vw, 30px);
+    max-width: 92%;
+    font-size: clamp(13px, 3.6vw, 15px);
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  /* MEMBER ROSTER */
+  #roster {
+    margin-top: 36px;
+    gap: 25px;
+  }
+
+  #roster .row {
+    column-gap: 12px;
+    row-gap: 21px;
+  }
+
+  #roster .m {
+    min-height: 84px;
+  }
+
+  #roster .nm {
+    font-size: 11px;
+  }
+
+  /* GANGS */
+  #gangs {
+    margin-top: 38px;
+    margin-bottom: 22px;
+  }
+
+  #gangs .gangs-card {
+    width: clamp(210px, 78vw, 250px);
+    min-height: 76px;
+    padding: 12px;
+  }
+
+  #gangs .gangs-card-name {
+    font-size: 13px;
+  }
+
+  #gangs .gangs-card-meta {
+    font-size: 10px;
+    gap: 8px;
+  }
+
+  #gangs .gangs-status {
+    font-size: 10px;
+    line-height: 1.6;
+    padding-inline: 10px;
+  }
+
+  #gangs .gangs-track {
+    animation-duration: 38s;
+  }
+
+  /* MEMBER PROFILE */
+  #profileModal {
+    padding:
+      max(8px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
+  }
+
+  #profileModal .tm {
+    width: 100%;
+    max-height: calc(100dvh - 16px);
+  }
+
+  #profileModal .tm-body {
+    padding: 16px 14px max(18px, env(safe-area-inset-bottom));
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  #profileModal .tm-body .grid {
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 7px 10px;
+  }
+
+  #profileModalAvatarWrap {
+    width: 64px;
+    height: 64px;
+  }
+
+  #profileModalName {
+    font-size: clamp(16px, 5vw, 20px);
+  }
+
+  #profileModalHandle {
+    font-size: 12px;
+  }
+
+  #profileModalClose {
+    width: 34px;
+    height: 34px;
+  }
+
+  #profileModalPath {
+    font-size: 10px;
+  }
+
+  /* LIGHTER BACKGROUND EFFECTS */
+  body.in #matrix {
+    opacity: .35;
+  }
+
+  body.in #smoke {
+    opacity: .7;
+  }
+
+  /* TOUCH FEEDBACK */
+  #roster .m:active .a {
+    transform: scale(.95);
+  }
+
+  #gangs .gangs-card:active {
+    transform: scale(.98);
+    border-color: rgba(255,36,56,.75);
+  }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+
+  #roster .row {
+    column-gap: 9px;
+  }
+
+  #gangs .gangs-card {
+    width: min(232px, 82vw);
+  }
+
+  #profileModal .tm-body {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  #profileModal .tm-body .grid {
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+}
