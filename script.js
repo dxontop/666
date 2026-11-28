@@ -109,7 +109,7 @@ const CONFIG =
 
   voidWardens: [
     { name:'nyx', music:'https://file.garden/awVxG5QkvdQT3UfA/blow%20my%20mind%20nyx.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/nyx1banner.gif', discordId:'919765436579610634' },
-    { name:'yuhan', music:'https://file.garden/awVxG5QkvdQT3UfA/Yuhan%20Gangsta%20Baby.mp3', discordId:'1301551459305001001' },
+    { name:'yuhan', music:'https://file.garden/awVxG5QkvdQT3UfA/Yuhan%20Gangsta%20Baby.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/95C0CF4A-4E85-48EC-AE2D-5818B57D52C1.gif', discordId:'1301551459305001001' },
     { name:'riri',  music:'https://file.garden/awVxG5QkvdQT3UfA/Para%20sa%20streets.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/b6w5es.gif', discordId:'1005743967423438879' },
     { name:'ego', discordId:'843509507899654155' },
     { name:'burn', discordId:'972416260908392591' },
