@@ -41,7 +41,7 @@ const CONFIG =
   
   discordInvite: {
     name: '666',
-    url: 'https://discord.gg/nNW8WBtxGw',
+    url: 'https://discord.gg/cmThSPQUWj',
   },
 
   asciiArt: `    .ue~~%u.       .ue~~%u.       .ue~~%u.
@@ -140,6 +140,29 @@ const CONFIG =
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
   ],
+  
+  gangs: {
+  refreshMs: 60000,
+
+  servers: [
+    {
+      name: '666',
+      invite: 'https://discord.gg/cmThSPQUWj'
+    },
+    {
+      name: 'mnl4',
+      invite: 'https://discord.gg/RNpbja7Yz'
+    },
+    {
+      name: 'singko',
+      invite: 'https://discord.gg/singko'
+    },
+    {
+      name: 'vanta',
+      invite: 'https://discord.gg/cqwcVzhq8s'
+    },
+  ],
+},
 
   music: {
     url: 'https://file.garden/awVxG5QkvdQT3UfA/we%20back%20666%20site.mp3',
@@ -191,6 +214,23 @@ document.getElementById('root').innerHTML = `
     <p class="mt-[46px] text-center text-[17px] tracking-[.02em] max-[700px]:text-[15px]"><span class="tagline">${esc(CONFIG.copy.heroTagline)}</span></p>
   </section>
   <div id="roster" class="mt-12 flex w-[min(1120px,100%)] flex-col items-center gap-[34px] max-[700px]:mt-10 max-[700px]:gap-7"></div>
+</div>
+
+ <!-- 666 GANGS -->
+  <section id="gangs" class="reveal w-full max-w-[1120px] mt-14">
+
+    <div class="sec-title">GANGS</div>
+
+    <div class="gangs-viewport" aria-label="Discord servers">
+      <div id="gangsTrack" class="gangs-track"></div>
+    </div>
+
+    <p id="gangsStatus" class="gangs-status" aria-live="polite">
+      Connecting to Discord servers...
+    </p>
+
+  </section>
+
 </div>
 
 <div id="hoverCard" class="invisible fixed z-[25] w-[216px] translate-y-1.5 scale-[.98] overflow-hidden rounded-lg border border-blood/35 bg-[#0a0104] opacity-0 shadow-[0_16px_42px_rgba(0,0,0,.82),0_0_28px_rgba(255,36,56,.14),inset_0_1px_0_rgba(255,60,75,.06)]" aria-hidden="true">
@@ -384,6 +424,33 @@ const rosterEl = document.getElementById('roster');
 rosterEl.innerHTML = GROUPS
   .map(([title, list, slots], gi) => sectionHTML(groupAnchor(gi), title, list, slots))
   .join('');
+
+
+const gangsGrid = document.getElementById('gangsGrid');
+
+if (gangsGrid) {
+  gangsGrid.innerHTML = (CONFIG.gangs.servers || []).map(server => `
+    <a href="${esc(server.invite)}"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="group flex flex-col gap-3 rounded-lg border border-blood/25 bg-[#0a0104] p-5 text-left transition hover:border-blood/60 hover:bg-blood/[.04]">
+
+      <span class="text-[9px] uppercase tracking-[.22em] text-blood-dim">
+        666 NETWORK
+      </span>
+
+      <span class="text-base uppercase tracking-[.12em] text-blood-soft">
+        ${esc(server.name)}
+      </span>
+
+      <span class="text-[10px] uppercase tracking-[.18em] text-blood">
+        JOIN SERVER ↗
+      </span>
+
+    </a>
+  `).join('');
+}
+  
 
 const revealRoot = document.getElementById('shell');
 const revealTargets = Array.from(revealRoot.querySelectorAll('.reveal'));
