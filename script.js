@@ -121,11 +121,11 @@ const CONFIG =
   ],
 
   reapers: [
-    { name:'matt', music:'https://file.garden/awVxG5QkvdQT3UfA/housewife%20tate.mp3', discordId:'1373311082214719561' },
+    { name:'matt', music:'https://file.garden/awVxG5QkvdQT3UfA/housewife%20tate.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/New_Project_7_86FB32A.gif', discordId:'1373311082214719561' },
     { name:'lance', music:'https://file.garden/awVxG5QkvdQT3UfA/ice%20ice%20lance.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/gothic.jpg', discordId:'947160516890079243' },
     { name:'disconnected', discordId:'864545257537667113' },
     { name:'gyuri', music:'https://file.garden/awVxG5QkvdQT3UfA/Gracenote%20-%20When%20I%20Dream%20About%20You.mp3', discordId:'1168573045267501140' },
-    { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/brent%20faiyaz%20-%20gang%20over%20luv%20nyx2.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/nyxbanner2', discordId:'1295876694267133986' },
+    { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%20-%20Anghell%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/lv_7659796833807502593_20261127051000.gif', discordId:'1295876694267133986' },
   ],
 
   dxpekids: [
@@ -133,6 +133,9 @@ const CONFIG =
     { name:'vera', music:'https://file.garden/awVxG5QkvdQT3UfA/Forgot%20about%20Dre.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/c73f03e4943f76faae68aec2edfc2697.gif', discordId:'976255572519321620' },
     { name:'viz', music:'https://file.garden/awVxG5QkvdQT3UfA/Incredible%20Sauce.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/iv13.gif', discordId:'876139616309215252' },
     { name:'kim', music:'https://file.garden/awVxG5QkvdQT3UfA/Agora%20Hills.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/c05c6ff5147e3684ffd5c4f0a51614cc.gif', discordId:'1358465168144732261' },
+    { name:'ans', music:'https://file.garden/awVxG5QkvdQT3UfA/Sir%2C%20This%20Is%20A%20Cutthroat%20Fashion.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/artplayer.org_download_1795921678351.gif', discordId:'884670189403267162' },
+    { name:'fae', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%2C%20Baby%20G%20-%20Gangsta%20Baby%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/2ffbb05d74fcdbc2b5294822b6fcf951.gif', discordId:'1561953404652355681' },
+    { name:'asura', music:'https://file.garden/awVxG5QkvdQT3UfA/ssstik.io_1795922195371.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/New_Project_153_0430C17.gif', discordId:'790913358312112148' },
   ],
 
   members: [
