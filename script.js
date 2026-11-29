@@ -162,6 +162,7 @@ const CONFIG =
     { name:'ans', music:'https://file.garden/awVxG5QkvdQT3UfA/Sir%2C%20This%20Is%20A%20Cutthroat%20Fashion.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/artplayer.org_download_1795921678351.gif', discordId:'884670189403267162' },
     { name:'fae', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%2C%20Baby%20G%20-%20Gangsta%20Baby%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/2ffbb05d74fcdbc2b5294822b6fcf951.gif', discordId:'1561953404652355681' },
     { name:'asura', music:'https://file.garden/awVxG5QkvdQT3UfA/ssstik.io_1795922195371.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/New_Project_153_0430C17.gif', discordId:'790913358312112148' },
+    { name:'riel', music:'https://file.garden/awVxG5QkvdQT3UfA/Consume%20Chase.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/07b465c48c0114086fc53a5defac16eb.gif', discordId:'1574411289374228480' },
   ],
 
   members: [
