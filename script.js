@@ -855,14 +855,7 @@ const FETCH_ART = `             .###.
           ###.  .##.
           .##.  .###
           .###  .##.
-        .....#..##....
-      .######    .######.
-     .###....#  #....#####.
-      #.    .#..#.    .####.
-..    .....###. ###...#  ###
- .#....######   .######   ##
-  ..######..      ....    ..
-                          .`;
+        .....#..##....`;
 
 const enterArt = document.getElementById('enterArt');
 const bannerEl = document.getElementById('banner');
