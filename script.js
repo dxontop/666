@@ -848,7 +848,7 @@ function initScrollReveal(){
   syncSides();
 }
 
-const FETCH_ART = `.ue~~%u.
+const FETCH_ART = `    .ue~~%u.
   .d88   z88i
  x888E  *8888
 :8888E   ^""
