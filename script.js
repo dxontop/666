@@ -169,6 +169,7 @@ const CONFIG =
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
+    { name:'z', discordId:'1496135258851119274' },
   ],
   
   gangs: {
