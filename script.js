@@ -170,6 +170,7 @@ const CONFIG =
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
     { name:'z', discordId:'1496135258851119274' },
+    { name:'nami', discordId:'1451564774423793664' },
   ],
   
   gangs: {
@@ -191,6 +192,10 @@ const CONFIG =
     {
       name: 'vanta',
       invite: 'https://discord.gg/cqwcVzhq8s'
+    },
+    {
+      name: 'zviex',
+      invite: 'https://discord.gg/NFsbchuQaP'
     },
   ],
 },
