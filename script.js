@@ -387,7 +387,7 @@ function profileBanner(member){
 }
 
 const validOnly = arr => (arr || []).filter(m => m && m.name && m.name.trim());
-const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.members];
+const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.members];
 const BYID = {};
 ALL_POOLS().forEach(pool => validOnly(pool).forEach(m => { if(!BYID[m.discordId]) BYID[m.discordId] = m; }));
 const ALL = Object.keys(BYID);
@@ -409,6 +409,7 @@ const GROUPS = [
   ['Twin Devils', CONFIG.twinDevils, 2],
   ['Reapers', CONFIG.reapers, 0],
   ['Dxpekids', CONFIG.dxpekids, 0],
+  ['West', CONFIG.west, 0],
   ['Members', CONFIG.members, 0],
 ];
 
