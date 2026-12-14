@@ -167,6 +167,7 @@ const CONFIG =
   ],
 
   west: [
+    { name:'sinistra', discordId:'863431837644226590' },
     { name:'loose', discordId:'764835531674615819' },
     { name:'riz', discordId:'1335119049398423603' },
     { name:'naoki', discordId:'1384165162122219644' },
@@ -179,7 +180,6 @@ const CONFIG =
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
     { name:'tisay', discordId:'1451564774423793664' },
-    { name:'sinistra', discordId:'863431837644226590' },
   ],
   
   gangs: {
