@@ -206,6 +206,10 @@ const CONFIG =
       name: 'zviex',
       invite: 'https://discord.gg/NFsbchuQaP'
     },
+    {
+      name: 'west',
+      invite: 'https://discord.gg/F85Keby8yj'
+    },
   ],
 },
 
