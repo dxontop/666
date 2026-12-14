@@ -167,7 +167,11 @@ const CONFIG =
   ],
 
   west: [
-    { name:'lunther', discordId:'764835531674615819' },
+    { name:'loose', discordId:'764835531674615819' },
+    { name:'riz', discordId:'1335119049398423603' },
+    { name:'naoki', discordId:'1384165162122219644' },
+    { name:'ley', discordId:'1442850718342971505' },
+    { name:'esha', discordId:'922460462883426304' },
   ],
   
   members: [
