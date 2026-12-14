@@ -175,6 +175,7 @@ const CONFIG =
     { name:'esha', discordId:'922460462883426304' },
     { name:'cain', discordId:'1473025958905905183' },
     { name:'dos', discordId:'1227341911396712478' },
+    { name:'yelle', discordId:'1363871060621262899' },
   ],
   
   members: [
