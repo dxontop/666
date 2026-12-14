@@ -166,6 +166,10 @@ const CONFIG =
     { name:'riel', music:'https://file.garden/awVxG5QkvdQT3UfA/Consume%20Chase.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/07b465c48c0114086fc53a5defac16eb.gif', discordId:'1574411289374228480' },
   ],
 
+  west: [
+    { name:'lunther', discordId:'764835531674615819' },
+  ],
+  
   members: [
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
