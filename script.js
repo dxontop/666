@@ -173,6 +173,7 @@ const CONFIG =
     { name:'naoki', discordId:'1384165162122219644' },
     { name:'ley', discordId:'1442850718342971505' },
     { name:'esha', discordId:'922460462883426304' },
+    { name:'cain', discordId:'1473025958905905183' },
   ],
   
   members: [
