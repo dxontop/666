@@ -152,6 +152,7 @@ const CONFIG =
     { name:'disconnected', discordId:'864545257537667113' },
     { name:'gyuri', music:'https://file.garden/awVxG5QkvdQT3UfA/Gracenote%20-%20When%20I%20Dream%20About%20You.mp3', discordId:'1168573045267501140' },
     { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%20-%20Anghell%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/lv_7659796833807502593_20261127051000.gif', discordId:'1295876694267133986' },
+    { name:'z', discordId:'1496135258851119274' },
   ],
 
   dxpekids: [
@@ -169,8 +170,8 @@ const CONFIG =
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
-    { name:'z', discordId:'1496135258851119274' },
     { name:'tisay', discordId:'1451564774423793664' },
+    { name:'sinistra', discordId:'863431837644226590' },
   ],
   
   gangs: {
