@@ -179,6 +179,10 @@ const CONFIG =
     { name:'hoshi', discordId:'1390495897611403407' },
   ],
   
+  synco: [
+    { name:'flick', discordId:'1530945147146076315' },
+  ],
+  
   members: [
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
@@ -403,7 +407,7 @@ function profileBanner(member){
 }
 
 const validOnly = arr => (arr || []).filter(m => m && m.name && m.name.trim());
-const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.members];
+const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.synco, CONFIG.members];
 const BYID = {};
 ALL_POOLS().forEach(pool => validOnly(pool).forEach(m => { if(!BYID[m.discordId]) BYID[m.discordId] = m; }));
 const ALL = Object.keys(BYID);
@@ -426,6 +430,7 @@ const GROUPS = [
   ['Reapers', CONFIG.reapers, 0],
   ['Dxpekids', CONFIG.dxpekids, 0],
   ['West', CONFIG.west, 0],
+  ['Synco', CONFIG.synco, 0],
   ['Members', CONFIG.members, 0],
 ];
 
