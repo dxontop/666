@@ -153,6 +153,7 @@ const CONFIG =
     { name:'gyuri', music:'https://file.garden/awVxG5QkvdQT3UfA/Gracenote%20-%20When%20I%20Dream%20About%20You.mp3', discordId:'1168573045267501140' },
     { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%20-%20Anghell%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/lv_7659796833807502593_20261127051000.gif', discordId:'1295876694267133986' },
     { name:'z', discordId:'1496135258851119274' },
+    { name:'flick', discordId:'1530945147146076315' },
   ],
 
   dxpekids: [
@@ -177,10 +178,6 @@ const CONFIG =
     { name:'dos', discordId:'1227341911396712478' },
     { name:'yelle', discordId:'1363871060621262899' },
     { name:'hoshi', discordId:'1390495897611403407' },
-  ],
-  
-  synco: [
-    { name:'flick', discordId:'1530945147146076315' },
   ],
   
   members: [
@@ -407,7 +404,7 @@ function profileBanner(member){
 }
 
 const validOnly = arr => (arr || []).filter(m => m && m.name && m.name.trim());
-const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.synco, CONFIG.members];
+const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.members];
 const BYID = {};
 ALL_POOLS().forEach(pool => validOnly(pool).forEach(m => { if(!BYID[m.discordId]) BYID[m.discordId] = m; }));
 const ALL = Object.keys(BYID);
@@ -430,7 +427,6 @@ const GROUPS = [
   ['Reapers', CONFIG.reapers, 0],
   ['Dxpekids', CONFIG.dxpekids, 0],
   ['West', CONFIG.west, 0],
-  ['Synco', CONFIG.synco, 0],
   ['Members', CONFIG.members, 0],
 ];
 
