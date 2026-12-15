@@ -153,7 +153,7 @@ const CONFIG =
     { name:'gyuri', music:'https://file.garden/awVxG5QkvdQT3UfA/Gracenote%20-%20When%20I%20Dream%20About%20You.mp3', discordId:'1168573045267501140' },
     { name:'nyx2', music:'https://file.garden/awVxG5QkvdQT3UfA/HELLMERRY%20-%20Anghell%20(Lyrics).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/lv_7659796833807502593_20261127051000.gif', discordId:'1295876694267133986' },
     { name:'z', discordId:'1496135258851119274' },
-    { name:'flick', music:'https://file.garden/awVxG5QkvdQT3UfA/Not%20Like%20Us%20(1).mp3', background:'', discordId:'1530945147146076315' },
+    { name:'flick', music:'https://file.garden/awVxG5QkvdQT3UfA/Not%20Like%20Us%20(1).mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/f1f_banner.jpg', discordId:'1530945147146076315' },
   ],
 
   dxpekids: [
