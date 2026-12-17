@@ -2,6 +2,26 @@
 {
   "rewrites": [
     {
+      "source": "/:slug",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "Discordbot"
+        }
+      ],
+      "destination": "/api/profile-og?slug=:slug"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+
+{
+  "rewrites": [
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
