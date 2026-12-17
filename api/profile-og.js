@@ -16,6 +16,7 @@ function escapeHtml(value) {
 
 module.exports = (req, res) => {
   const slug = String(req.query.slug || '').toLowerCase();
+
   const description = descriptions[slug] || DEFAULT_DESCRIPTION;
 
   const safeSlug = escapeHtml(slug);
