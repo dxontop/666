@@ -168,11 +168,10 @@ const CONFIG =
   ],
 
   west: [
-    { name:'sinistra', discordId:'863431837644226590' },
+    { name:'sinistra', music:'https://file.garden/awVxG5QkvdQT3UfA/BUMPIN.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/23d59aa2e9b1665351f5d5544fc875be.gif', discordId:'863431837644226590' },
     { name:'loose', discordId:'764835531674615819' },
     { name:'riz', discordId:'1335119049398423603' },
     { name:'naoki', discordId:'1384165162122219644' },
-    { name:'ley', discordId:'1442850718342971505' },
     { name:'esha', discordId:'922460462883426304' },
     { name:'cain', discordId:'1473025958905905183' },
     { name:'dos', discordId:'1227341911396712478' },
