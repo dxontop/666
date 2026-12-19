@@ -177,6 +177,7 @@ const CONFIG =
     { name:'dos', discordId:'1227341911396712478' },
     { name:'yelle', discordId:'1363871060621262899' },
     { name:'hoshi', discordId:'1390495897611403407' },
+    { name:'rantia', discordId:'1127061410602565662' },
   ],
   
   sais: [
