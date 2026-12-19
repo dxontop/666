@@ -179,7 +179,7 @@ const CONFIG =
     { name:'hoshi', discordId:'1390495897611403407' },
   ],
   
-  666: [
+  sais: [
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
@@ -403,7 +403,7 @@ function profileBanner(member){
 }
 
 const validOnly = arr => (arr || []).filter(m => m && m.name && m.name.trim());
-const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.666];
+const ALL_POOLS = () => [CONFIG.oneAboveAll, CONFIG.thronekeeper, CONFIG.voidWardens, CONFIG.twinDevils, CONFIG.reapers, CONFIG.dxpekids, CONFIG.west, CONFIG.sais];
 const BYID = {};
 ALL_POOLS().forEach(pool => validOnly(pool).forEach(m => { if(!BYID[m.discordId]) BYID[m.discordId] = m; }));
 const ALL = Object.keys(BYID);
@@ -426,7 +426,7 @@ const GROUPS = [
   ['Reapers', CONFIG.reapers, 0],
   ['Dxpekids', CONFIG.dxpekids, 0],
   ['West', CONFIG.west, 0],
-  ['666', CONFIG.666, 0],
+  ['Tres Sais', CONFIG.sais, 0],
 ];
 
 const CARD_CLS = 'm group/card flex w-[84px] max-[700px]:w-[72px] max-[360px]:w-16 cursor-pointer appearance-none flex-col items-center border-0 bg-transparent p-0 text-center font-[inherit] text-inherit [-webkit-tap-highlight-color:transparent]';
