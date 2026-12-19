@@ -180,6 +180,7 @@ const CONFIG =
   ],
   
   sais: [
+    { name:'dar', music:'https://file.garden/awVxG5QkvdQT3UfA/ssstik.io_1797662146087.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/newjeans-minji.gif', discordId:'1200423427664777237' },
     { name:'omsimnida', discordId:'736197542244778115' },
     { name:'jano', discordId:'903443943423901726' },
     { name:'lian', music:'https://file.garden/awVxG5QkvdQT3UfA/Roxanne.mp3', discordId:'1358441188599791781' },
@@ -426,7 +427,7 @@ const GROUPS = [
   ['Reapers', CONFIG.reapers, 0],
   ['Dxpekids', CONFIG.dxpekids, 0],
   ['West', CONFIG.west, 0],
-  ['Tres Sais', CONFIG.sais, 0],
+  ['666', CONFIG.sais, 0],
 ];
 
 const CARD_CLS = 'm group/card flex w-[84px] max-[700px]:w-[72px] max-[360px]:w-16 cursor-pointer appearance-none flex-col items-center border-0 bg-transparent p-0 text-center font-[inherit] text-inherit [-webkit-tap-highlight-color:transparent]';
