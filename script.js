@@ -178,6 +178,7 @@ const CONFIG =
     { name:'yelle', discordId:'1363871060621262899' },
     { name:'hoshi', discordId:'1390495897611403407' },
     { name:'rantia', discordId:'1127061410602565662' },
+    { name:'ikko', music:'https://file.garden/awVxG5QkvdQT3UfA/Cico%20Buff.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/821e48b14a8905757c31827564908a6b.gif', discordId:'890035348300771360' },
   ],
   
   sais: [
