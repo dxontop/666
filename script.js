@@ -180,7 +180,7 @@ const CONFIG =
     { name:'rantia', discordId:'1127061410602565662' },
     { name:'ikko', music:'https://file.garden/awVxG5QkvdQT3UfA/Cico%20Buff.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/821e48b14a8905757c31827564908a6b.gif', discordId:'890035348300771360' },
     { name:'shen', discordId:'1527891641065672757' },
-    { name:'ikko', music:'https://file.garden/awVxG5QkvdQT3UfA/Nights.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/24e4f8499933a8518d949321e82cb81c.jpg', discordId:'1510643193727684619' },
+    { name:'tunther', music:'https://file.garden/awVxG5QkvdQT3UfA/Nights.mp3', background:'https://file.garden/awVxG5QkvdQT3UfA/24e4f8499933a8518d949321e82cb81c.jpg', discordId:'1510643193727684619' },
   ],
   
   sais: [
